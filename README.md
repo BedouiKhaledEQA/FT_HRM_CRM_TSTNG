@@ -2,4 +2,6 @@
 
 Selenium Java TestNG Automation Framework.
 
+Nouveau Test
+
 CI/CD: Jenkins + GitHub.
